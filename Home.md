@@ -4,7 +4,7 @@
 ## 개발 회의록
 https://www.notion.so/20220621-46487b91dff2435a8f3b03e9ecee1707
 
-<a href="">회의록</a>
+<a href="https://github.com/secondlinefirefist/caffeineMarket/wiki/회의록">회의록</a>
 
 ## 코드 컨벤션
 ```
