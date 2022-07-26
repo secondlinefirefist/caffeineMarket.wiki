@@ -1,5 +1,4 @@
 # caffeineMarket
-## API 명세
 
 ## 코드 컨벤션
 ```
