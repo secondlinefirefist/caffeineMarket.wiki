@@ -1,4 +1,3 @@
-# caffeineMarket
 
 ## 코드 컨벤션
 ```
